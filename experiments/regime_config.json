@@ -1,0 +1,59 @@
+{
+  "protocol_version": "1.0-freeze-2026-09-27",
+  "evidence_label": "SIMULATED",
+  "pilot": {
+    "demand_ratios": [0.70, 1.00, 1.30],
+    "resource_ratios": [0.10, 0.15, 0.20, 0.30, 1.00],
+    "seeds": [20270101, 20270102, 20270103, 20270104]
+  },
+  "full_grid_draft": {
+    "demand_ratios": [0.55, 0.70, 0.85, 1.00, 1.15, 1.30, 1.45],
+    "resource_ratios": [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.55, 0.60, 0.65, 0.70, 0.80, 0.90, 1.00, 1.20],
+    "validation_seed_start": 20271001,
+    "validation_seed_count": 30
+  },
+  "confirmatory_campaign": {
+    "demand_ratios": [0.55, 0.70, 0.85, 1.00, 1.15, 1.30, 1.45],
+    "case_a_resource_ratios": [0.65, 0.70, 0.80, 0.90, 1.00, 1.20],
+    "case_b_resource_ratios": [0.20, 0.25, 0.30, 0.40, 0.50, 0.70, 1.00, 1.20],
+    "case_a_boundary_check_ratio": 0.65,
+    "case_b_boundary_check_ratio": 0.20,
+    "validation_seed_start": 20271001,
+    "validation_seed_count": 30
+  },
+  "feasibility_audit": {
+    "resource_ratios": [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.55, 0.60, 0.65, 0.70, 0.80, 0.90, 1.00, 1.20],
+    "seed_start": 20270501,
+    "seed_count": 50,
+    "minimum_feedback_valid_rate": 0.95,
+    "maximum_bus_utilization": 1.0
+  },
+  "case_b": {
+    "primary_pair": ["SYNC_AOI", "PI"],
+    "anchor": "FF",
+    "reference_baud": 115200.0,
+    "speed_limit_rpm": 180.0,
+    "controller_gains": {
+      "kp": 0.11,
+      "ki": 0.38,
+      "sync_gain": 0.20,
+      "acceleration_clip_rpm_per_s": 1000.0
+    }
+  },
+  "case_a": {
+    "primary_pair": ["C3", "C2-S"],
+    "reference_baud": 115200.0,
+    "speed_limit_rpm": 165.0
+  },
+  "primary_analysis": {
+    "metrics": ["pose_error_m", "synchronization_rmse"],
+    "practical_margins": {
+      "pose_error_m": 0.01,
+      "synchronization_rmse": 0.005
+    },
+    "familywise_alpha": 0.05,
+    "max_t_bootstrap_replicates": 10000,
+    "bootstrap_seed": 20279901,
+    "resampling_unit": "paired_seed_block_across_all_feasible_cells"
+  }
+}

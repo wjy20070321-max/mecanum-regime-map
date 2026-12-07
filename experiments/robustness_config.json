@@ -1,0 +1,21 @@
+{
+  "protocol_version": "1.0-robustness-freeze-2026-09-27",
+  "evidence_label": "SIMULATED",
+  "case": "A",
+  "metric": "synchronization_rmse",
+  "comparators": ["C3", "C2-S"],
+  "demand_ratios": [0.55, 0.625, 0.70, 0.775, 0.85, 0.925, 1.00],
+  "coarse_reference_demands": [0.55, 0.70, 0.85, 1.00],
+  "resource_ratios": [0.70, 0.90, 1.20],
+  "seed_start": 20272001,
+  "seed_count": 30,
+  "practical_margin": 0.005,
+  "familywise_alpha": 0.05,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20279921,
+  "grid_stability": {
+    "minimum_classification_agreement": 0.90,
+    "maximum_direct_reversals": 0,
+    "maximum_transition_zone_width": 0.30
+  }
+}

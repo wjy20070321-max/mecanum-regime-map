@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# MATLAB / Octave
+*.asv
+*.mex*
+slprj/
+*.png~
+
+# Generated outputs
+outputs/
+figures/
+results/
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binaries (do not commit raw simulation artifacts)
+*.mat
+*.mp4
+*.avi
+*.step
+*.STEP
+*.zip
+*.rar
